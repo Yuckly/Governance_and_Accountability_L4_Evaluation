@@ -1,0 +1,49 @@
+{
+  "overall_score": "7/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 1,
+      "evidence": "Postmortems are conducted with a focus on learning from incidents.",
+      "gaps": "No specific mention of AI-related incident definitions or scope."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 1,
+      "evidence": "Postmortem processes involve cross-functional stakeholders.",
+      "gaps": "No clear evidence of defined roles and escalation paths for AI incidents."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": "No evidence of detection or reporting channels for AI incidents.",
+      "gaps": "Lack of monitoring or alerting mechanisms for AI system behavior."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No evidence of documented runbooks or timelines for AI incidents.",
+      "gaps": "Absence of step-by-step procedures or target timelines for incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 2,
+      "evidence": "Structured postmortem processes with enhanced templates and metadata.",
+      "gaps": "None identified."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 2,
+      "evidence": "Tools to aggregate postmortems and identify common themes for improvement.",
+      "gaps": "None identified."
+    }
+  },
+  "strengths": [
+    "Structured postmortem processes with enhanced templates.",
+    "Tools for aggregating postmortems to identify improvement areas."
+  ],
+  "weaknesses": [
+    "Lack of specific AI incident definitions and scope.",
+    "No evidence of detection or reporting channels for AI incidents."
+  ],
+  "recommendations": [
+    "Develop clear definitions and scope for AI-related incidents.",
+    "Implement detection and reporting mechanisms for AI incidents."
+  ],
+  "summary": "The organization has a structured postmortem process and tools for identifying improvement areas, but lacks specific AI incident definitions and detection mechanisms. Improvements are needed in defining roles and establishing reporting channels for AI incidents."
+}

@@ -1,0 +1,49 @@
+{
+  "overall_score": "3/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "board_mandate_and_responsibility": {
+      "score": 1,
+      "evidence": "The document mentions a Board of Directors but lacks explicit details on AI risk oversight responsibilities.",
+      "gaps": "No explicit assignment of AI risk oversight responsibility in board charters or governance documents."
+    },
+    "ai_risk_governance_structure": {
+      "score": 0,
+      "evidence": "No evidence of a clear governance structure connecting management and the board on AI risk.",
+      "gaps": "Lacks defined roles, responsibilities, and escalation paths for AI risk reporting to the board."
+    },
+    "ai_risk_reporting_cadence_and_content": {
+      "score": 0,
+      "evidence": "No evidence of regular AI risk reporting to the board.",
+      "gaps": "No defined reporting cadence or content related to AI risks."
+    },
+    "annual_ai_risk_review_and_attestation": {
+      "score": 0,
+      "evidence": "No evidence of an annual AI risk review or attestation at the board level.",
+      "gaps": "Lacks processes for annual AI risk review and formal attestation."
+    },
+    "integration_into_strategy_and_risk_appetite": {
+      "score": 1,
+      "evidence": "Mentions commitment to responsible AI development and ISO 42001 certification.",
+      "gaps": "No explicit links to enterprise strategy or risk appetite regarding AI risks."
+    },
+    "documentation_evidence_and_minutes": {
+      "score": 1,
+      "evidence": "ISO 42001 certification suggests some level of documentation.",
+      "gaps": "No specific board or committee minutes or artifacts documenting AI risk discussions."
+    }
+  },
+  "strengths": [
+    "ISO 42001 certification indicates a commitment to AI governance.",
+    "Public commitment to responsible AI development."
+  ],
+  "weaknesses": [
+    "Lack of explicit board-level AI risk oversight responsibilities.",
+    "No evidence of regular AI risk reporting or annual reviews."
+  ],
+  "recommendations": [
+    "Establish explicit board-level responsibilities for AI risk oversight.",
+    "Implement regular AI risk reporting and annual review processes."
+  ],
+  "summary": "The document shows a commitment to responsible AI development through ISO 42001 certification but lacks evidence of formal board-level AI risk oversight. There is no clear governance structure or regular reporting and review processes for AI risks."
+}

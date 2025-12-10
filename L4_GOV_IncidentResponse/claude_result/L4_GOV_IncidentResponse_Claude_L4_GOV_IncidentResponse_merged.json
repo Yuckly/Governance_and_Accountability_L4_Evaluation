@@ -1,0 +1,202 @@
+{
+  "overall_score": "5/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 1,
+      "evidence": [
+        "No specific incident response policy or definitions for AI incidents found.",
+        "Document mentions Deployment and Security Standards related to AI model risks.",
+        "No evidence of a formal incident response policy or standard covering AI-related incidents.",
+        "No specific incident response policy or definitions for AI incidents are mentioned.",
+        "No specific mention of AI incident response policy or definitions.",
+        "No evidence of a formal incident response policy or standard for AI-related incidents.",
+        "No evidence of formal incident response policy or standard for AI-related incidents.",
+        "No evidence of formal incident response policy for AI-related incidents.",
+        "No specific mention of AI-related incident response policy or scope definitions."
+      ],
+      "gaps": [
+        "Lack of formal incident response policy covering AI-related incidents.",
+        "No specific incident response policy or clear definitions of AI incidents provided.",
+        "Lack of clear definitions and scope for AI incidents.",
+        "Lack of formal incident response policy or definitions for AI-related incidents.",
+        "Lack of formal incident response policy or standard for AI-related incidents.",
+        "Lack of clear definitions and scope for AI incidents.",
+        "Lack of clear definitions and scope for AI incidents.",
+        "Lack of clear definitions and scope for AI incidents.",
+        "Lack of formal incident response policy for AI incidents."
+      ]
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 1,
+      "evidence": [
+        "No evidence of defined roles or escalation paths for AI incidents.",
+        "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+        "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+        "The document mentions roles like the Responsible Scaling Officer and escalation to the CEO.",
+        "No clear roles or escalation paths for AI incidents identified.",
+        "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+        "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+        "No evidence of defined roles or escalation paths for AI incidents.",
+        "Roles like RSO, President, and Navex Case Manager are mentioned for handling reports."
+      ],
+      "gaps": [
+        "Absence of RACI-type descriptions or escalation criteria for AI incidents.",
+        "Lacks RACI-type descriptions and escalation criteria.",
+        "Absence of RACI-type descriptions and escalation criteria.",
+        "No clear RACI-type descriptions or detailed escalation paths for AI incidents.",
+        "Absence of defined roles, responsibilities, and escalation criteria for AI incidents.",
+        "Absence of RACI-type descriptions and escalation criteria.",
+        "Absence of RACI-type descriptions or escalation criteria.",
+        "Absence of RACI-type descriptions and escalation criteria.",
+        "No clear escalation paths or specific roles for AI incidents."
+      ]
+    },
+    "incident_detection_reporting_channels": {
+      "score": 1,
+      "evidence": [
+        "No mechanisms for detecting or reporting AI incidents identified.",
+        "Mentions vulnerability reporting channels and bug bounty for universal jailbreaks.",
+        "No evidence of mechanisms to detect and report AI incidents.",
+        "No specific mechanisms for detecting or reporting AI incidents are described.",
+        "Vulnerability reporting channels and bug bounty for jailbreaks mentioned.",
+        "No evidence of mechanisms to detect and report AI incidents.",
+        "No evidence of mechanisms for detecting or reporting AI incidents.",
+        "No evidence of mechanisms for detecting or reporting AI incidents.",
+        "Multiple reporting channels are available for noncompliance issues."
+      ],
+      "gaps": [
+        "Missing monitoring, alerting, or reporting channels for AI incidents.",
+        "No detailed mechanisms for incident detection or integration with IR tools.",
+        "Missing monitoring, alerting, and reporting channels for AI incidents.",
+        "Absence of monitoring, alerting, or reporting channels for AI incidents.",
+        "No comprehensive detection and reporting mechanisms for AI incidents.",
+        "Missing monitoring, alerting, and reporting channels for AI incidents.",
+        "No monitoring, alerting, or reporting channels for AI incidents.",
+        "Missing monitoring, alerting, and reporting channels for AI incidents.",
+        "No specific mechanisms for detecting or reporting AI incidents."
+      ]
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": [
+        "No documented runbooks or timelines for AI incident response found.",
+        "No evidence of documented runbooks or timelines for AI incident response.",
+        "No evidence of documented runbooks or playbooks for AI incident response.",
+        "No mention of runbooks or playbooks for AI incident response.",
+        "No documented runbooks or timelines for AI incident response found.",
+        "No evidence of documented runbooks or playbooks for AI incident response.",
+        "No evidence of documented runbooks or playbooks for AI incident response.",
+        "No evidence of documented runbooks or timelines for AI incident response.",
+        "No evidence of runbooks or timelines for AI incident response."
+      ],
+      "gaps": [
+        "Lack of step-by-step procedures or target timelines for AI incident response.",
+        "Lacks step-by-step procedures and communication protocols.",
+        "Lack of step-by-step procedures and timelines for incident response.",
+        "Lack of documented procedures or timelines for AI incident response.",
+        "Lack of step-by-step procedures and timelines for AI incident response.",
+        "Lack of step-by-step procedures and timelines for incident response.",
+        "Lack of step-by-step procedures or timelines for incident response.",
+        "Lack of step-by-step procedures and target timelines for incident response.",
+        "Absence of documented procedures for AI incident response."
+      ]
+    },
+    "post_incident_review_root_cause": {
+      "score": 1,
+      "evidence": [
+        "General commitment to safety and security measures, but no specific PIR processes.",
+        "No evidence of structured post-incident review processes for AI incidents.",
+        "No evidence of structured post-incident review processes for AI incidents.",
+        "There is a mention of audits and assessments, but not specifically for post-incident reviews.",
+        "Internal reviews and feedback loops mentioned for policy refinement.",
+        "No evidence of structured post-incident review processes for AI incidents.",
+        "No evidence of structured post-incident review processes for AI incidents.",
+        "No evidence of structured post-incident review processes for AI incidents.",
+        "No mention of post-incident review processes for AI incidents."
+      ],
+      "gaps": [
+        "No structured PIR or root cause analysis processes for AI incidents.",
+        "Lacks requirements for PIRs and root cause analysis.",
+        "Missing requirements for PIRs and root cause analysis.",
+        "No structured post-incident review processes or root cause analysis for AI incidents.",
+        "No structured post-incident review process or root cause analysis for AI incidents.",
+        "Missing requirements for PIRs and root cause analysis.",
+        "Absence of root cause analysis or documentation templates.",
+        "Missing requirements for PIRs and root cause analysis.",
+        "Lack of structured PIR or root cause analysis for AI incidents."
+      ]
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 1,
+      "evidence": [
+        "Commitment to governance and transparency, but no specific tracking of corrective actions.",
+        "Document mentions ongoing assessments and updates based on evolving understanding.",
+        "No evidence of tracking and governance of corrective actions from incidents.",
+        "The document discusses sharing findings and updates on remediation efforts.",
+        "Tracking and investigation of noncompliance with corrective actions noted.",
+        "No evidence of tracking and governance of corrective actions from incidents.",
+        "No evidence of tracking or governance of corrective actions from incidents.",
+        "No evidence of tracking or governance of corrective actions from AI incidents.",
+        "Periodic updates to the board and case management are mentioned."
+      ],
+      "gaps": [
+        "No evidence of tracking corrective actions or periodic reporting to leadership.",
+        "No evidence of tracking corrective actions or periodic reporting to leadership.",
+        "Absence of action item tracking and verification processes.",
+        "No detailed tracking or governance of corrective actions from AI incidents.",
+        "No evidence of systematic tracking and governance of corrective actions from AI incidents.",
+        "Absence of action item tracking and governance mechanisms.",
+        "No system of record or periodic reporting for corrective actions.",
+        "Absence of action item tracking and periodic reporting.",
+        "No specific tracking or governance for corrective actions from AI incidents."
+      ]
+    }
+  },
+  "strengths": [
+    "Commitment to governance and transparency.",
+    "Mentions deployment and security standards for AI models.",
+    "Internal review processes for policy refinement are in place.",
+    "Focus on safety and security measures for AI models.",
+    "Multiple reporting channels for noncompliance issues.",
+    "Vulnerability reporting channels are established.",
+    "Commitment to audits and sharing findings with management.",
+    "Periodic updates to the board regarding noncompliance cases.",
+    "Involvement of high-level roles like the CEO and Responsible Scaling Officer in decision-making.",
+    "Includes vulnerability reporting channels and bug bounty programs."
+  ],
+  "weaknesses": [
+    "Lack of defined roles and escalation paths for AI incidents.",
+    "Lack of documented runbooks and timelines for AI incident response.",
+    "No evidence of structured post-incident review processes.",
+    "No specific AI incident response policy or procedures.",
+    "No formal incident response policy for AI incidents",
+    "Lack of defined roles and responsibilities for incident management.",
+    "Lack of specific incident response policies and procedures for AI incidents.",
+    "No formal incident response policy for AI incidents.",
+    "Lack of defined roles and escalation paths for incident management.",
+    "Lack of structured post-incident review processes for AI incidents.",
+    "No formal AI incident response policy or definitions.",
+    "No clear mechanisms for incident detection and reporting.",
+    "No formal incident response policies for AI-related incidents.",
+    "Lacks specific incident response policies and definitions.",
+    "No formal incident response policies for AI systems.",
+    "Lack of defined roles and escalation paths"
+  ],
+  "recommendations": [
+    "Establish clear roles, responsibilities, and escalation paths for incident management.",
+    "Establish clear detection and reporting channels for AI incidents.",
+    "Develop and document a formal incident response policy for AI-related incidents.",
+    "Establish clear roles, responsibilities, and escalation paths for AI incidents.",
+    "Develop and document a formal incident response policy for AI-related incidents",
+    "Establish structured post-incident review processes for AI incidents.",
+    "Define roles, responsibilities, and escalation paths for AI incident management.",
+    "Develop and document a formal incident response policy specifically for AI-related incidents.",
+    "Define roles and responsibilities for incident management and establish escalation paths.",
+    "Develop and implement a formal AI incident response policy.",
+    "Define roles, responsibilities, and escalation paths for AI incidents",
+    "Develop and document a formal incident response policy for AI incidents.",
+    "Develop and document a formal AI incident response policy."
+  ],
+  "summary": "Merged from 9 chunks using MAX scoring per criterion. Final overall score = 5/12 for L4_GOV_IncidentResponse."
+}

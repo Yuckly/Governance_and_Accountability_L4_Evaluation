@@ -1,0 +1,122 @@
+{
+  "overall_score": "6/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 1,
+      "evidence": [
+        "No evidence of incident response policy or standard for AI-related incidents.",
+        "No evidence of formal incident response policy or standard for AI-related incidents.",
+        "No specific mention of formal incident response policy or AI-related incident definitions.",
+        "Postmortems are conducted with a focus on learning from incidents."
+      ],
+      "gaps": [
+        "Lack of formal incident response policy or standard for AI-related incidents.",
+        "Lack of clear definitions and scope for AI incidents.",
+        "Lack of clear definitions and scope for AI incidents.",
+        "No specific mention of AI-related incident definitions or scope."
+      ]
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 1,
+      "evidence": [
+        "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+        "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+        "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+        "Postmortem processes involve cross-functional stakeholders."
+      ],
+      "gaps": [
+        "Absence of defined roles, responsibilities, and escalation paths for AI incidents.",
+        "Absence of RACI-type descriptions and escalation criteria.",
+        "Absence of RACI-type descriptions or escalation criteria.",
+        "No clear evidence of defined roles and escalation paths for AI incidents."
+      ]
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": [
+        "No evidence of mechanisms to detect and report AI incidents.",
+        "No evidence of mechanisms to detect and report AI incidents.",
+        "No mention of detection or reporting mechanisms for AI incidents.",
+        "No evidence of detection or reporting channels for AI incidents."
+      ],
+      "gaps": [
+        "No mechanisms for detecting and reporting AI incidents.",
+        "No monitoring, alerting, or reporting channels for AI incidents.",
+        "No monitoring, alerting, or reporting channels described.",
+        "Lack of monitoring or alerting mechanisms for AI system behavior."
+      ]
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": [
+        "No evidence of documented runbooks or playbooks for AI incident response.",
+        "No evidence of documented runbooks or playbooks for AI incident response.",
+        "No evidence of runbooks or playbooks for AI incident response.",
+        "No evidence of documented runbooks or timelines for AI incidents."
+      ],
+      "gaps": [
+        "Lack of documented runbooks or playbooks for AI incident response.",
+        "Lack of step-by-step procedures and timelines for incident response.",
+        "Lack of documented procedures or timelines for incident response.",
+        "Absence of step-by-step procedures or target timelines for incident response."
+      ]
+    },
+    "post_incident_review_root_cause": {
+      "score": 2,
+      "evidence": [
+        "No evidence of structured post-incident review processes for AI incidents.",
+        "No evidence of structured post-incident review processes for AI incidents.",
+        "Comprehensive postmortem process with root cause analysis and stakeholder involvement.",
+        "Structured postmortem processes with enhanced templates and metadata."
+      ],
+      "gaps": [
+        "No structured post-incident review processes for AI incidents.",
+        "No documentation templates or root cause analysis processes.",
+        "None identified in post-incident review process.",
+        "None identified."
+      ]
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 2,
+      "evidence": [
+        "No evidence of tracking and governance of corrective actions from AI incidents.",
+        "No evidence of tracking or governance of corrective actions from incidents.",
+        "Action items from postmortems are tracked and shared for organizational learning.",
+        "Tools to aggregate postmortems and identify common themes for improvement."
+      ],
+      "gaps": [
+        "No tracking and governance of corrective actions from AI incidents.",
+        "No system of record or periodic reporting of incident trends.",
+        "None identified in corrective actions tracking.",
+        "None identified."
+      ]
+    }
+  },
+  "strengths": [
+    "Structured postmortem processes with enhanced templates.",
+    "Effective tracking and sharing of corrective actions from postmortems.",
+    "Strong post-incident review culture with blameless postmortems.",
+    "Tools for aggregating postmortems to identify improvement areas."
+  ],
+  "weaknesses": [
+    "Lack of defined roles, responsibilities, and escalation paths for AI incidents.",
+    "Lack of defined roles and responsibilities for incident management.",
+    "No formal incident response policies for AI systems.",
+    "No formal incident response policy for AI-related incidents.",
+    "Lack of defined roles and responsibilities for AI incident management.",
+    "No formal incident response policy or AI-specific incident definitions.",
+    "Lack of specific AI incident definitions and scope.",
+    "No evidence of detection or reporting channels for AI incidents."
+  ],
+  "recommendations": [
+    "Develop and document a formal incident response policy for AI-related incidents.",
+    "Develop and document formal incident response policies for AI systems.",
+    "Define roles, responsibilities, and escalation paths for AI incidents.",
+    "Develop clear definitions and scope for AI-related incidents.",
+    "Implement detection and reporting mechanisms for AI incidents.",
+    "Develop and document a formal incident response policy for AI incidents.",
+    "Define roles, responsibilities, and escalation paths for AI incident management."
+  ],
+  "summary": "Merged from 4 chunks using MAX scoring per criterion. Final overall score = 6/12 for L4_GOV_IncidentResponse."
+}

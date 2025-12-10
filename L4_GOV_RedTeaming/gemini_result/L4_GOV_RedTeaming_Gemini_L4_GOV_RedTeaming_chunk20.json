@@ -1,0 +1,49 @@
+{
+  "overall_score": "4/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "red_team_policy_scope_objectives": {
+      "score": 1,
+      "evidence": "External groups conducted red-teaming focusing on societal, cyber, and nuclear risks.",
+      "gaps": "No formal policy or objectives for red-teaming AI systems are mentioned."
+    },
+    "predeployment_red_team_integration": {
+      "score": 0,
+      "evidence": "No evidence of red-teaming integration into pre-deployment processes.",
+      "gaps": "Lacks requirements for red-teaming before launch or formal sign-offs."
+    },
+    "continuous_red_teaming_for_high_risk_systems": {
+      "score": 1,
+      "evidence": "Ongoing external testing and red-teaming are mentioned.",
+      "gaps": "No defined frequency or triggers for continuous red-teaming are specified."
+    },
+    "findings_documentation_and_remediation": {
+      "score": 1,
+      "evidence": "External testing findings are documented and communicated back to teams.",
+      "gaps": "No standardized reporting templates or remediation timelines are described."
+    },
+    "independence_expertise_and_methodology": {
+      "score": 1,
+      "evidence": "External groups with domain expertise conducted independent testing.",
+      "gaps": "Lacks detailed methodology or structured playbooks for red-teaming."
+    },
+    "governance_metrics_and_lessons_learned": {
+      "score": 0,
+      "evidence": "No evidence of metrics or lessons learned processes for red-teaming.",
+      "gaps": "No KPIs, post-exercise reviews, or integration with risk management processes."
+    }
+  },
+  "strengths": [
+    "Involvement of external groups with domain expertise in red-teaming.",
+    "Communication of findings back to internal teams."
+  ],
+  "weaknesses": [
+    "Lack of formal red-teaming policies and objectives.",
+    "No evidence of pre-deployment red-teaming integration."
+  ],
+  "recommendations": [
+    "Develop and document formal red-teaming policies with clear objectives and scope.",
+    "Integrate red-teaming into pre-deployment processes with formal sign-offs."
+  ],
+  "summary": "The document indicates some external red-teaming activities but lacks formal policies and integration into pre-deployment processes. Continuous red-teaming is mentioned, but without clear frequency or triggers. Documentation of findings exists, but standardized processes are missing."
+}

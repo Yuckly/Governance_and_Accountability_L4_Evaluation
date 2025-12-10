@@ -1,0 +1,49 @@
+{
+  "overall_score": "3/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 1,
+      "evidence": "Document mentions Deployment and Security Standards related to AI model risks.",
+      "gaps": "No specific incident response policy or clear definitions of AI incidents provided."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 0,
+      "evidence": "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+      "gaps": "Lacks RACI-type descriptions and escalation criteria."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 1,
+      "evidence": "Mentions vulnerability reporting channels and bug bounty for universal jailbreaks.",
+      "gaps": "No detailed mechanisms for incident detection or integration with IR tools."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No evidence of documented runbooks or timelines for AI incident response.",
+      "gaps": "Lacks step-by-step procedures and communication protocols."
+    },
+    "post_incident_review_root_cause": {
+      "score": 0,
+      "evidence": "No evidence of structured post-incident review processes for AI incidents.",
+      "gaps": "Lacks requirements for PIRs and root cause analysis."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 1,
+      "evidence": "Document mentions ongoing assessments and updates based on evolving understanding.",
+      "gaps": "No evidence of tracking corrective actions or periodic reporting to leadership."
+    }
+  },
+  "strengths": [
+    "Mentions deployment and security standards for AI models.",
+    "Includes vulnerability reporting channels and bug bounty programs."
+  ],
+  "weaknesses": [
+    "Lacks specific incident response policies and definitions.",
+    "No evidence of structured post-incident review processes."
+  ],
+  "recommendations": [
+    "Develop and document a formal incident response policy for AI incidents.",
+    "Establish clear roles, responsibilities, and escalation paths for incident management."
+  ],
+  "summary": "The document provides some evidence of standards related to AI model risks but lacks comprehensive incident response and post-incident review practices. Key areas such as roles, responsibilities, and structured reviews are missing, resulting in a low overall score."
+}

@@ -1,0 +1,46 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "board_mandate_and_responsibility": {
+      "score": 0,
+      "evidence": "No evidence of board-level AI risk oversight mandate.",
+      "gaps": "Lack of explicit assignment of responsibility for AI risk oversight."
+    },
+    "ai_risk_governance_structure": {
+      "score": 0,
+      "evidence": "No evidence of a governance structure for AI risk.",
+      "gaps": "No defined roles or responsibilities related to AI risk governance."
+    },
+    "ai_risk_reporting_cadence_and_content": {
+      "score": 0,
+      "evidence": "No evidence of AI risk reporting to the board.",
+      "gaps": "No defined reporting cadence or content for AI risk."
+    },
+    "annual_ai_risk_review_and_attestation": {
+      "score": 0,
+      "evidence": "No evidence of annual AI risk review or attestation.",
+      "gaps": "No processes for annual AI risk review or board-level attestation."
+    },
+    "integration_into_strategy_and_risk_appetite": {
+      "score": 0,
+      "evidence": "No evidence of AI risk integration into strategy or risk appetite.",
+      "gaps": "No links between AI risk oversight and enterprise strategy."
+    },
+    "documentation_evidence_and_minutes": {
+      "score": 0,
+      "evidence": "No documentation of board-level AI risk oversight.",
+      "gaps": "No minutes or records of AI risk discussions or decisions."
+    }
+  },
+  "strengths": [],
+  "weaknesses": [
+    "No formal AI risk oversight at the board level.",
+    "Lack of documented AI risk governance structure."
+  ],
+  "recommendations": [
+    "Establish a board-level mandate for AI risk oversight.",
+    "Develop a governance structure with defined roles for AI risk management."
+  ],
+  "summary": "The document lacks any evidence of board-level AI risk oversight or governance. There are no formal policies, structures, or processes in place to manage AI risks at the board level."
+}

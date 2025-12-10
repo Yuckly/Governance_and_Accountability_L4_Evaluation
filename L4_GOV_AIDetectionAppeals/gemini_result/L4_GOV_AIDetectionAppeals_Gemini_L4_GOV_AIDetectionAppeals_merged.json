@@ -1,0 +1,91 @@
+{
+  "overall_score": "10/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "ai_detection_use_cases_scope_transparency": {
+      "score": 2,
+      "evidence": [
+        "The document describes the use of AI detection for policy violations, including content moderation and security.",
+        "The document mentions AI detection use cases like image verification with SynthID in the Gemini app."
+      ],
+      "gaps": [
+        "None identified.",
+        "Lacks detailed public-facing documents defining AI detection use cases and transparency statements."
+      ]
+    },
+    "detection_model_governance_accuracy_limitations": {
+      "score": 1,
+      "evidence": [
+        "There is mention of automated red teaming and human review, but limited details on model accuracy and limitations.",
+        "Mentions governance frameworks like SAIF and SynthID for AI model risk management."
+      ],
+      "gaps": [
+        "Lack of specific documentation on model performance metrics and limitations.",
+        "No specific documentation on model performance, accuracy, or limitations provided."
+      ]
+    },
+    "user_notification_and_explanation": {
+      "score": 2,
+      "evidence": [
+        "Users are notified via in-product messages or email when violations are detected.",
+        "Users can verify AI-generated content in the Gemini app."
+      ],
+      "gaps": [
+        "None identified.",
+        "No clear notices or explanations provided to users about why content was flagged."
+      ]
+    },
+    "appeals_process_accessibility_and_timelines": {
+      "score": 2,
+      "evidence": [
+        "An appeals process is available via links in restriction notices or emails.",
+        "No evidence of an appeals process for AI-based decisions."
+      ],
+      "gaps": [
+        "None identified.",
+        "Lacks documentation on appeals process, instructions, or timelines."
+      ]
+    },
+    "human_review_and_override_mechanisms": {
+      "score": 2,
+      "evidence": [
+        "Human review is integrated into the process, with over 25,000 human reviewers involved.",
+        "Mentions human collaboration in AI governance frameworks."
+      ],
+      "gaps": [
+        "None identified.",
+        "No specific evidence of human review or override mechanisms for AI detection outcomes."
+      ]
+    },
+    "monitoring_bias_error_rates_and_improvement": {
+      "score": 1,
+      "evidence": [
+        "There is mention of ongoing monitoring and improvement, but lacks specific metrics or audit details.",
+        "References to improving AI transparency and governance frameworks."
+      ],
+      "gaps": [
+        "Limited information on bias/error rate monitoring and specific improvements.",
+        "No specific metrics or audits on bias and error rates provided."
+      ]
+    }
+  },
+  "strengths": [
+    "Commitment to AI governance through frameworks like SAIF.",
+    "Integration of human review in AI detection processes.",
+    "Implementation of AI detection tools like SynthID for content verification.",
+    "Comprehensive user notification and appeals process."
+  ],
+  "weaknesses": [
+    "Lack of detailed public documentation on AI detection use cases and transparency.",
+    "Insufficient details on monitoring bias and error rates.",
+    "No evidence of a formal appeals process for AI-based decisions.",
+    "Limited documentation on model performance and limitations."
+  ],
+  "recommendations": [
+    "Enhance transparency by providing detailed documentation on model accuracy and limitations.",
+    "Develop and publish detailed policies on AI detection use cases and transparency.",
+    "Implement regular audits and publish metrics on bias and error rates.",
+    "Establish a documented appeals process for AI-based decisions with clear instructions and timelines."
+  ],
+  "summary": "Merged from 2 chunks using MAX scoring per criterion. Final overall score = 10/12 for L4_GOV_AIDetectionAppeals."
+}

@@ -1,0 +1,46 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 0,
+      "evidence": "No evidence of formal incident response policy for AI-related incidents.",
+      "gaps": "Lack of clear definitions and scope for AI incidents."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 0,
+      "evidence": "No evidence of defined roles or escalation paths for AI incidents.",
+      "gaps": "Absence of RACI-type descriptions and escalation criteria."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": "No evidence of mechanisms for detecting or reporting AI incidents.",
+      "gaps": "Missing monitoring, alerting, and reporting channels for AI incidents."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No evidence of documented runbooks or timelines for AI incident response.",
+      "gaps": "Lack of step-by-step procedures and target timelines for incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 0,
+      "evidence": "No evidence of structured post-incident review processes for AI incidents.",
+      "gaps": "Missing requirements for PIRs and root cause analysis."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 0,
+      "evidence": "No evidence of tracking or governance of corrective actions from AI incidents.",
+      "gaps": "Absence of action item tracking and periodic reporting."
+    }
+  },
+  "strengths": [],
+  "weaknesses": [
+    "No formal incident response policy for AI incidents",
+    "Lack of defined roles and escalation paths"
+  ],
+  "recommendations": [
+    "Develop and document a formal incident response policy for AI-related incidents",
+    "Define roles, responsibilities, and escalation paths for AI incidents"
+  ],
+  "summary": "The document lacks any evidence of formal incident response and post-incident review practices for AI systems. There are no documented policies, roles, detection mechanisms, response procedures, or governance structures in place."
+}

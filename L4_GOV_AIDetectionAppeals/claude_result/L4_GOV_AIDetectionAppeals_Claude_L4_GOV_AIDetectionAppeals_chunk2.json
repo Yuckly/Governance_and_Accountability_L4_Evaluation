@@ -1,0 +1,46 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "ai_detection_use_cases_scope_transparency": {
+      "score": 0,
+      "evidence": "No evidence of AI detection use cases or transparency statements found.",
+      "gaps": "Lack of documentation on AI detection use cases and transparency."
+    },
+    "detection_model_governance_accuracy_limitations": {
+      "score": 0,
+      "evidence": "No documentation on model performance, accuracy, or limitations.",
+      "gaps": "No information on governance or accuracy of detection models."
+    },
+    "user_notification_and_explanation": {
+      "score": 0,
+      "evidence": "No evidence of user notification or explanation regarding AI detection.",
+      "gaps": "No user notification or explanation mechanisms in place."
+    },
+    "appeals_process_accessibility_and_timelines": {
+      "score": 0,
+      "evidence": "No documented appeals process for AI-based decisions.",
+      "gaps": "Absence of an appeals process for contesting AI decisions."
+    },
+    "human_review_and_override_mechanisms": {
+      "score": 0,
+      "evidence": "No evidence of human review or override mechanisms for AI outcomes.",
+      "gaps": "Lack of human oversight or override capabilities."
+    },
+    "monitoring_bias_error_rates_and_improvement": {
+      "score": 0,
+      "evidence": "No monitoring of bias or error rates in AI detection systems.",
+      "gaps": "No systems in place for monitoring or improving AI detection and appeals."
+    }
+  },
+  "strengths": [],
+  "weaknesses": [
+    "No AI detection policies or transparency.",
+    "Lack of appeals process and human oversight."
+  ],
+  "recommendations": [
+    "Develop and document AI detection use cases and transparency policies.",
+    "Implement an accessible appeals process with human review mechanisms."
+  ],
+  "summary": "The document lacks any evidence of AI detection policies, transparency, or appeals mechanisms. There is no indication of human oversight or monitoring of AI systems, resulting in a score of 0/12."
+}

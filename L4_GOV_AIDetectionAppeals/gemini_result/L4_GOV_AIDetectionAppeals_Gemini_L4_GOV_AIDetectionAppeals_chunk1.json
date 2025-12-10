@@ -1,0 +1,49 @@
+{
+  "overall_score": "10/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "ai_detection_use_cases_scope_transparency": {
+      "score": 2,
+      "evidence": "The document describes the use of AI detection for policy violations, including content moderation and security.",
+      "gaps": "None identified."
+    },
+    "detection_model_governance_accuracy_limitations": {
+      "score": 1,
+      "evidence": "There is mention of automated red teaming and human review, but limited details on model accuracy and limitations.",
+      "gaps": "Lack of specific documentation on model performance metrics and limitations."
+    },
+    "user_notification_and_explanation": {
+      "score": 2,
+      "evidence": "Users are notified via in-product messages or email when violations are detected.",
+      "gaps": "None identified."
+    },
+    "appeals_process_accessibility_and_timelines": {
+      "score": 2,
+      "evidence": "An appeals process is available via links in restriction notices or emails.",
+      "gaps": "None identified."
+    },
+    "human_review_and_override_mechanisms": {
+      "score": 2,
+      "evidence": "Human review is integrated into the process, with over 25,000 human reviewers involved.",
+      "gaps": "None identified."
+    },
+    "monitoring_bias_error_rates_and_improvement": {
+      "score": 1,
+      "evidence": "There is mention of ongoing monitoring and improvement, but lacks specific metrics or audit details.",
+      "gaps": "Limited information on bias/error rate monitoring and specific improvements."
+    }
+  },
+  "strengths": [
+    "Comprehensive user notification and appeals process.",
+    "Integration of human review in AI detection processes."
+  ],
+  "weaknesses": [
+    "Limited documentation on model performance and limitations.",
+    "Insufficient details on monitoring bias and error rates."
+  ],
+  "recommendations": [
+    "Enhance transparency by providing detailed documentation on model accuracy and limitations.",
+    "Implement regular audits and publish metrics on bias and error rates."
+  ],
+  "summary": "The organization has a robust AI detection and appeals process with clear user notifications and human review integration. However, it lacks detailed documentation on model performance and bias/error monitoring, which limits its overall governance effectiveness."
+}

@@ -1,0 +1,49 @@
+{
+  "overall_score": "6/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 0,
+      "evidence": "No specific mention of formal incident response policy or AI-related incident definitions.",
+      "gaps": "Lack of clear definitions and scope for AI incidents."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 0,
+      "evidence": "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+      "gaps": "Absence of RACI-type descriptions or escalation criteria."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": "No mention of detection or reporting mechanisms for AI incidents.",
+      "gaps": "No monitoring, alerting, or reporting channels described."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No evidence of runbooks or playbooks for AI incident response.",
+      "gaps": "Lack of documented procedures or timelines for incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 2,
+      "evidence": "Comprehensive postmortem process with root cause analysis and stakeholder involvement.",
+      "gaps": "None identified in post-incident review process."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 2,
+      "evidence": "Action items from postmortems are tracked and shared for organizational learning.",
+      "gaps": "None identified in corrective actions tracking."
+    }
+  },
+  "strengths": [
+    "Strong post-incident review culture with blameless postmortems.",
+    "Effective tracking and sharing of corrective actions from postmortems."
+  ],
+  "weaknesses": [
+    "No formal incident response policy or AI-specific incident definitions.",
+    "Lack of defined roles, responsibilities, and escalation paths for AI incidents."
+  ],
+  "recommendations": [
+    "Develop and document a formal incident response policy for AI incidents.",
+    "Define roles, responsibilities, and escalation paths for AI incident management."
+  ],
+  "summary": "The organization has a robust post-incident review process with a strong focus on blameless postmortems and corrective action tracking. However, it lacks formal incident response policies, defined roles, and detection mechanisms for AI incidents, resulting in a partial alignment with L4 governance standards."
+}

@@ -1,0 +1,49 @@
+{
+  "overall_score": "4/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "ai_detection_use_cases_scope_transparency": {
+      "score": 1,
+      "evidence": "Mentions of content moderation and algorithmic review.",
+      "gaps": "Lacks detailed scope and transparency statements."
+    },
+    "detection_model_governance_accuracy_limitations": {
+      "score": 0,
+      "evidence": "No evidence of model governance or accuracy documentation.",
+      "gaps": "No mention of model performance or limitations."
+    },
+    "user_notification_and_explanation": {
+      "score": 1,
+      "evidence": "Reference to reporting content and appealing account suspension.",
+      "gaps": "No detailed user notification or explanation process."
+    },
+    "appeals_process_accessibility_and_timelines": {
+      "score": 1,
+      "evidence": "Mentions appeal process in T&S Support Center.",
+      "gaps": "Lacks detailed instructions and timelines for appeals."
+    },
+    "human_review_and_override_mechanisms": {
+      "score": 1,
+      "evidence": "Mentions human review in content moderation.",
+      "gaps": "No detailed criteria or authority for human override."
+    },
+    "monitoring_bias_error_rates_and_improvement": {
+      "score": 0,
+      "evidence": "No evidence of monitoring or improvement processes.",
+      "gaps": "No mention of bias or error rate monitoring."
+    }
+  },
+  "strengths": [
+    "Mentions of content moderation and appeal processes.",
+    "Inclusion of human review in content moderation."
+  ],
+  "weaknesses": [
+    "Lacks detailed AI detection use cases and transparency.",
+    "No evidence of model governance or monitoring processes."
+  ],
+  "recommendations": [
+    "Develop and document detailed AI detection use cases and transparency statements.",
+    "Implement monitoring and improvement processes for AI detection systems."
+  ],
+  "summary": "The document provides some references to content moderation and appeal processes but lacks comprehensive policies and transparency regarding AI detection use cases. There is no evidence of model governance or monitoring for bias and error rates, indicating significant gaps in meeting L4 governance standards."
+}

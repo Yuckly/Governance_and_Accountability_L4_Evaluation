@@ -1,0 +1,46 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "board_mandate_and_responsibility": {
+      "score": 0,
+      "evidence": "No explicit assignment of responsibility for AI risk oversight found.",
+      "gaps": "Lack of board-level mandate or responsibility for AI risk oversight."
+    },
+    "ai_risk_governance_structure": {
+      "score": 0,
+      "evidence": "No defined governance structure connecting management and board on AI risk.",
+      "gaps": "Absence of roles, responsibilities, or committees for AI risk governance."
+    },
+    "ai_risk_reporting_cadence_and_content": {
+      "score": 0,
+      "evidence": "No evidence of regular AI risk reporting to the board.",
+      "gaps": "Lack of defined reporting cadence or meaningful content on AI risks."
+    },
+    "annual_ai_risk_review_and_attestation": {
+      "score": 0,
+      "evidence": "No evidence of annual AI risk review or attestation at the board level.",
+      "gaps": "Missing processes for annual review or formal attestation of AI risks."
+    },
+    "integration_into_strategy_and_risk_appetite": {
+      "score": 0,
+      "evidence": "No integration of AI risk oversight into enterprise strategy or risk appetite.",
+      "gaps": "AI risk considerations not linked to strategic planning or risk appetite."
+    },
+    "documentation_evidence_and_minutes": {
+      "score": 0,
+      "evidence": "No documentation or minutes of board-level AI risk oversight found.",
+      "gaps": "Lack of documented evidence of AI risk discussions or decisions."
+    }
+  },
+  "strengths": [],
+  "weaknesses": [
+    "No formal AI risk oversight at the board level.",
+    "Lack of documented AI risk governance structure and processes."
+  ],
+  "recommendations": [
+    "Establish a board-level mandate for AI risk oversight.",
+    "Develop a clear governance structure and regular reporting process for AI risks."
+  ],
+  "summary": "The document lacks evidence of board-level AI risk oversight, governance structures, or reporting processes. There is no integration of AI risk into strategy or documentation of oversight activities."
+}

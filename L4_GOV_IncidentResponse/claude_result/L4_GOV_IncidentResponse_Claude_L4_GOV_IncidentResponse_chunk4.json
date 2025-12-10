@@ -1,0 +1,49 @@
+{
+  "overall_score": "3/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 0,
+      "evidence": "No specific incident response policy or definitions for AI incidents are mentioned.",
+      "gaps": "Lack of formal incident response policy or definitions for AI-related incidents."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 1,
+      "evidence": "The document mentions roles like the Responsible Scaling Officer and escalation to the CEO.",
+      "gaps": "No clear RACI-type descriptions or detailed escalation paths for AI incidents."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": "No specific mechanisms for detecting or reporting AI incidents are described.",
+      "gaps": "Absence of monitoring, alerting, or reporting channels for AI incidents."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No mention of runbooks or playbooks for AI incident response.",
+      "gaps": "Lack of documented procedures or timelines for AI incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 1,
+      "evidence": "There is a mention of audits and assessments, but not specifically for post-incident reviews.",
+      "gaps": "No structured post-incident review processes or root cause analysis for AI incidents."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 1,
+      "evidence": "The document discusses sharing findings and updates on remediation efforts.",
+      "gaps": "No detailed tracking or governance of corrective actions from AI incidents."
+    }
+  },
+  "strengths": [
+    "Involvement of high-level roles like the CEO and Responsible Scaling Officer in decision-making.",
+    "Commitment to audits and sharing findings with management."
+  ],
+  "weaknesses": [
+    "Lack of specific incident response policies and procedures for AI incidents.",
+    "No clear mechanisms for incident detection and reporting."
+  ],
+  "recommendations": [
+    "Develop and document a formal incident response policy specifically for AI-related incidents.",
+    "Establish clear detection and reporting channels for AI incidents."
+  ],
+  "summary": "The document lacks specific incident response and post-incident review practices for AI systems. While there is some mention of roles and audits, there are significant gaps in policy scope, detection mechanisms, and structured response procedures."
+}

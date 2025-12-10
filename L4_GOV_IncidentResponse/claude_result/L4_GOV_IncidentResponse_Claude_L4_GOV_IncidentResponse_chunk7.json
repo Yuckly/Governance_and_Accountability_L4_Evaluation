@@ -1,0 +1,46 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 0,
+      "evidence": "No evidence of formal incident response policy or standard for AI-related incidents.",
+      "gaps": "Lack of clear definitions and scope for AI incidents."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 0,
+      "evidence": "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+      "gaps": "Absence of RACI-type descriptions or escalation criteria."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": "No evidence of mechanisms for detecting or reporting AI incidents.",
+      "gaps": "No monitoring, alerting, or reporting channels for AI incidents."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No evidence of documented runbooks or playbooks for AI incident response.",
+      "gaps": "Lack of step-by-step procedures or timelines for incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 0,
+      "evidence": "No evidence of structured post-incident review processes for AI incidents.",
+      "gaps": "Absence of root cause analysis or documentation templates."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 0,
+      "evidence": "No evidence of tracking or governance of corrective actions from incidents.",
+      "gaps": "No system of record or periodic reporting for corrective actions."
+    }
+  },
+  "strengths": [],
+  "weaknesses": [
+    "No formal incident response policies for AI-related incidents.",
+    "Lack of defined roles and responsibilities for incident management."
+  ],
+  "recommendations": [
+    "Develop and document a formal incident response policy for AI incidents.",
+    "Define roles and responsibilities for incident management and establish escalation paths."
+  ],
+  "summary": "The document lacks any evidence of formal incident response and post-incident review practices for AI systems. There are no documented policies, roles, detection mechanisms, or corrective action tracking related to AI incidents."
+}

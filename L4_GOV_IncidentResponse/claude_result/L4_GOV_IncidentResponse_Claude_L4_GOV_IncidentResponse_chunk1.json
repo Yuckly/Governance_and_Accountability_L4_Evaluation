@@ -1,0 +1,49 @@
+{
+  "overall_score": "2/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 0,
+      "evidence": "No specific incident response policy or definitions for AI incidents found.",
+      "gaps": "Lack of formal incident response policy covering AI-related incidents."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 0,
+      "evidence": "No evidence of defined roles or escalation paths for AI incidents.",
+      "gaps": "Absence of RACI-type descriptions or escalation criteria for AI incidents."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": "No mechanisms for detecting or reporting AI incidents identified.",
+      "gaps": "Missing monitoring, alerting, or reporting channels for AI incidents."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No documented runbooks or timelines for AI incident response found.",
+      "gaps": "Lack of step-by-step procedures or target timelines for AI incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 1,
+      "evidence": "General commitment to safety and security measures, but no specific PIR processes.",
+      "gaps": "No structured PIR or root cause analysis processes for AI incidents."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 1,
+      "evidence": "Commitment to governance and transparency, but no specific tracking of corrective actions.",
+      "gaps": "No evidence of tracking corrective actions or periodic reporting to leadership."
+    }
+  },
+  "strengths": [
+    "Commitment to governance and transparency.",
+    "Focus on safety and security measures for AI models."
+  ],
+  "weaknesses": [
+    "No formal incident response policy for AI incidents.",
+    "Lack of defined roles and responsibilities for incident management."
+  ],
+  "recommendations": [
+    "Develop and document a formal incident response policy for AI-related incidents.",
+    "Define roles, responsibilities, and escalation paths for AI incident management."
+  ],
+  "summary": "The document lacks a formal incident response framework for AI systems. While there is a commitment to safety and governance, specific processes for incident management and post-incident reviews are missing. The organization should establish clear policies and procedures to meet L4 requirements."
+}

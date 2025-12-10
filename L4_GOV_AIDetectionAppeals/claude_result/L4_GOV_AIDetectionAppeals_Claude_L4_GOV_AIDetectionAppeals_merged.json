@@ -1,0 +1,125 @@
+{
+  "overall_score": "6/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "ai_detection_use_cases_scope_transparency": {
+      "score": 1,
+      "evidence": [
+        "The document outlines various use cases and mentions the involvement of AI in high-risk areas.",
+        "No evidence of AI detection use cases or transparency statements found.",
+        "Mentions of content moderation and algorithmic review.",
+        "Detection models flag potentially harmful content based on Usage Policy."
+      ],
+      "gaps": [
+        "Lacks detailed transparency on AI vs. human review roles and specific AI detection systems.",
+        "Lack of documentation on AI detection use cases and transparency.",
+        "Lacks detailed scope and transparency statements.",
+        "Lacks detailed public documentation on AI detection use cases and transparency statements."
+      ]
+    },
+    "detection_model_governance_accuracy_limitations": {
+      "score": 1,
+      "evidence": [
+        "Mentions safeguards and human-in-the-loop for high-risk cases.",
+        "No documentation on model performance, accuracy, or limitations.",
+        "No evidence of model governance or accuracy documentation.",
+        "Acknowledges potential for false positives/negatives and invites user feedback."
+      ],
+      "gaps": [
+        "No specific documentation on model accuracy, limitations, or thresholds.",
+        "No information on governance or accuracy of detection models.",
+        "No mention of model performance or limitations.",
+        "No specific documentation on model performance metrics or governance controls."
+      ]
+    },
+    "user_notification_and_explanation": {
+      "score": 1,
+      "evidence": [
+        "Users are informed about AI involvement in high-risk use cases.",
+        "No evidence of user notification or explanation regarding AI detection.",
+        "Reference to reporting content and appealing account suspension.",
+        "No evidence of user notification or explanation mechanisms for AI detection decisions."
+      ],
+      "gaps": [
+        "Does not provide detailed explanations for flagged content or decisions.",
+        "No user notification or explanation mechanisms in place.",
+        "No detailed user notification or explanation process.",
+        "Lacks notices or explanations for users when content/behavior is flagged."
+      ]
+    },
+    "appeals_process_accessibility_and_timelines": {
+      "score": 1,
+      "evidence": [
+        "Users can report issues via email or feedback features.",
+        "No documented appeals process for AI-based decisions.",
+        "Mentions appeal process in T&S Support Center.",
+        "No documented appeals process for AI-based decisions."
+      ],
+      "gaps": [
+        "No clear appeals process or timelines for review are documented.",
+        "Absence of an appeals process for contesting AI decisions.",
+        "Lacks detailed instructions and timelines for appeals.",
+        "No instructions or timelines for appealing AI decisions."
+      ]
+    },
+    "human_review_and_override_mechanisms": {
+      "score": 1,
+      "evidence": [
+        "High-risk cases require human-in-the-loop.",
+        "No evidence of human review or override mechanisms for AI outcomes.",
+        "Mentions human review in content moderation.",
+        "Mentions human feedback but lacks formal human review processes."
+      ],
+      "gaps": [
+        "No detailed criteria for human review or authority to override AI decisions.",
+        "Lack of human oversight or override capabilities.",
+        "No detailed criteria or authority for human override.",
+        "No clear criteria or authority for human review and override of AI decisions."
+      ]
+    },
+    "monitoring_bias_error_rates_and_improvement": {
+      "score": 1,
+      "evidence": [
+        "Safeguards team is mentioned for monitoring.",
+        "No monitoring of bias or error rates in AI detection systems.",
+        "No evidence of monitoring or improvement processes.",
+        "User feedback is encouraged to improve safety systems."
+      ],
+      "gaps": [
+        "No specific metrics or processes for monitoring bias and error rates.",
+        "No systems in place for monitoring or improving AI detection and appeals.",
+        "No mention of bias or error rate monitoring.",
+        "No evidence of systematic monitoring or reporting on bias and error rates."
+      ]
+    }
+  },
+  "strengths": [
+    "Mentions of content moderation and appeal processes.",
+    "Inclusion of human review in content moderation.",
+    "Implements safety filters to flag harmful content.",
+    "Inclusion of human-in-the-loop for high-risk use cases.",
+    "Acknowledges potential for AI detection errors and seeks user feedback.",
+    "Users are informed about AI involvement in certain decisions."
+  ],
+  "weaknesses": [
+    "Lacks detailed AI detection use cases and transparency.",
+    "No clear appeals process or monitoring of bias and error rates.",
+    "Lack of detailed transparency and documentation on AI detection systems.",
+    "No AI detection policies or transparency.",
+    "Lacks comprehensive documentation on AI detection use cases and transparency.",
+    "Lack of appeals process and human oversight.",
+    "No formal appeals process or human review mechanisms in place.",
+    "No evidence of model governance or monitoring processes."
+  ],
+  "recommendations": [
+    "Establish a formal appeals process with clear instructions and timelines.",
+    "Enhance transparency regarding AI detection systems and monitoring practices.",
+    "Implement monitoring and improvement processes for AI detection systems.",
+    "Develop and document detailed AI detection use cases and transparency statements.",
+    "Develop and document AI detection use cases and transparency policies.",
+    "Develop and publish detailed documentation on AI detection use cases and transparency.",
+    "Develop and document a clear appeals process with timelines.",
+    "Implement an accessible appeals process with human review mechanisms."
+  ],
+  "summary": "Merged from 4 chunks using MAX scoring per criterion. Final overall score = 6/12 for L4_GOV_AIDetectionAppeals."
+}

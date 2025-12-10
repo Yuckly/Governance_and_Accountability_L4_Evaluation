@@ -1,0 +1,209 @@
+{
+  "overall_score": "8/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "red_team_policy_scope_objectives": {
+      "score": 2,
+      "evidence": [
+        "The document mentions external red-teaming partners and evaluations related to model capabilities.",
+        "The document mentions red-teaming related to ASL-3 Deployment Standard and threat modeling.",
+        "Mentions of red-teaming during research and development.",
+        "No specific mention of a formal red-teaming policy for AI systems.",
+        "The document mentions red-teaming as part of security measures but lacks specific objectives and scope.",
+        "No specific mention of a formal red-teaming policy for AI systems.",
+        "The document mentions red-teaming approaches and objectives related to AI safety and security.",
+        "The document outlines various red teaming methods, including domain-specific, multilingual, and automated approaches, indicating a comprehensive scope.",
+        "No specific evidence of a formal red-teaming policy for AI systems."
+      ],
+      "gaps": [
+        "No specific red-teaming policy or objectives are detailed.",
+        "Lacks a formal policy document explicitly stating objectives, scope, and risk focus areas.",
+        "Lack of detailed policy or objectives specific to red-teaming for AI systems.",
+        "Lack of documented objectives, scope, and risk focus areas for red-teaming.",
+        "No detailed policy or scope for red-teaming specific to AI systems is provided.",
+        "Lack of documented objectives, scope, and risk focus areas for red-teaming.",
+        "Lacks detailed formal policy documentation and specific risk focus areas.",
+        "No specific mention of a formal policy document.",
+        "Lack of documented objectives, scope, and risk focus areas for red-teaming."
+      ]
+    },
+    "predeployment_red_team_integration": {
+      "score": 2,
+      "evidence": [
+        "No evidence of red-teaming integration into pre-deployment processes is provided.",
+        "Pre-deployment testing of real-time classifiers and bug bounty programs are mentioned.",
+        "Reference to pre-deployment red-teaming.",
+        "No evidence of red-teaming integration into pre-deployment processes.",
+        "No evidence of integration of red-teaming into pre-deployment processes.",
+        "No evidence of red-teaming integration into pre-deployment processes.",
+        "Pre-deployment testing by US and UK AI Safety Institutes is mentioned.",
+        "Pre-deployment red teaming is emphasized, particularly for new model capabilities and modalities.",
+        "No evidence of integration of red-teaming into pre-deployment processes."
+      ],
+      "gaps": [
+        "Lacks requirements for red-teaming before launch or formal sign-offs.",
+        "No clear evidence of formal integration into pre-deployment processes or gating criteria.",
+        "No detailed integration with pre-deployment processes or formal sign-offs.",
+        "No requirements or criteria for red-teaming before launch.",
+        "Lacks requirements or criteria for pre-deployment red-teaming.",
+        "Absence of requirements for red-teaming before launch or formal sign-offs.",
+        "No specific gating criteria or formal sign-off processes described.",
+        "Lacks explicit mention of formal sign-offs or approvals.",
+        "Absence of requirements for red-teaming before launch or formal sign-offs."
+      ]
+    },
+    "continuous_red_teaming_for_high_risk_systems": {
+      "score": 1,
+      "evidence": [
+        "No mention of ongoing or periodic red-teaming after deployment.",
+        "Ongoing bug bounty program and continuous stress testing of classifiers are mentioned.",
+        "No evidence of ongoing or periodic red-teaming post-deployment.",
+        "No mention of ongoing or periodic red-teaming after deployment.",
+        "Mentions regular engagement with red teamers but lacks specifics on continuous red-teaming for high-risk systems.",
+        "Mentions periodic, independent testing with expert red-teamers.",
+        "Ongoing monitoring and evaluation efforts are implied.",
+        "Mentions ongoing efforts and partnerships for red teaming, especially in national security contexts.",
+        "No evidence of ongoing or periodic red-teaming after deployment."
+      ],
+      "gaps": [
+        "No defined frequency or triggers for additional exercises.",
+        "No specific frequency or triggers for red-teaming exercises are detailed.",
+        "Lack of defined frequency or triggers for continuous red-teaming.",
+        "No defined frequency or triggers for continuous red-teaming.",
+        "No defined frequency or triggers for continuous red-teaming exercises.",
+        "No defined frequency or triggers for continuous red-teaming exercises.",
+        "No defined frequency or triggers for continuous red-teaming exercises.",
+        "No defined frequency or specific triggers for continuous red teaming.",
+        "No defined frequency or triggers for additional red-teaming exercises."
+      ]
+    },
+    "findings_documentation_and_remediation": {
+      "score": 1,
+      "evidence": [
+        "No evidence of documentation or remediation processes for red-team findings.",
+        "Bug bounty findings are used for remediation, and vulnerabilities are addressed.",
+        "Mentions of rapid response and triage for jailbreaks.",
+        "No evidence of documentation or remediation processes for red-team findings.",
+        "No evidence of documentation or remediation processes for red-team findings.",
+        "No evidence of documentation, triage, or remediation of red-team findings.",
+        "Some findings and improvements are discussed.",
+        "The document discusses iterative processes and testing efficacy of guardrails.",
+        "No evidence of documentation, triage, or remediation of red-team findings."
+      ],
+      "gaps": [
+        "Lacks standardized reporting or tracking systems for findings.",
+        "No standardized reporting templates or detailed remediation processes are described.",
+        "No standardized reporting or tracking systems for red-team findings.",
+        "Lack of standardized reporting or tracking systems for findings.",
+        "Lacks standardized reporting or remediation procedures.",
+        "Lack of standardized reporting or tracking systems for findings.",
+        "No standardized reporting templates or remediation processes are detailed.",
+        "No mention of standardized reporting templates or tracking systems.",
+        "Lack of standardized reporting or tracking systems for findings."
+      ]
+    },
+    "independence_expertise_and_methodology": {
+      "score": 1,
+      "evidence": [
+        "Mentions external red-teaming partners and expert sessions.",
+        "Collaboration with external experts and HackerOne for bug bounty program.",
+        "No specific evidence of independent or skilled red-teaming.",
+        "Mention of external validation and auditing, but not specific to red-teaming.",
+        "Engagement with external experts is mentioned, but details on methodology and independence are lacking.",
+        "Mentions use of industry-renowned expert red-teamers.",
+        "Involvement of external experts and government partnerships is noted.",
+        "Collaboration with external experts and diverse methodologies are highlighted.",
+        "No evidence of red-teaming conducted by skilled or independent teams."
+      ],
+      "gaps": [
+        "No detailed description of team expertise or structured methodologies.",
+        "Lacks detailed descriptions of red-team expertise and structured methodologies.",
+        "Lack of descriptions of team expertise or structured methodologies.",
+        "No detailed description of red-team expertise or methodologies.",
+        "No detailed description of team expertise or structured methodologies.",
+        "No detailed description of methodologies or independence of teams.",
+        "Lacks detailed description of methodologies or independence of teams.",
+        "Lacks details on independence and structured methodologies.",
+        "No descriptions of team expertise or structured methodologies used."
+      ]
+    },
+    "governance_metrics_and_lessons_learned": {
+      "score": 1,
+      "evidence": [
+        "The document suggests a commitment to learning and iterating on safety measures.",
+        "Bug bounty program provides a signal for classifier performance.",
+        "General mention of continuous evaluation and updates.",
+        "Continuous improvement and external audits mentioned, but not specific to red-teaming.",
+        "No evidence of governance metrics or lessons learned processes related to red-teaming.",
+        "Some mention of sharing findings with management and using external validation.",
+        "Mentions lessons learned and improvements in security.",
+        "Iterative approach and policy recommendations suggest learning from past exercises.",
+        "No evidence of governance or improvement of red-teaming using metrics."
+      ],
+      "gaps": [
+        "No specific metrics, KPIs, or integration with broader risk management processes are mentioned.",
+        "No specific metrics, KPIs, or lessons learned processes are outlined.",
+        "No specific metrics or lessons learned from red-teaming exercises.",
+        "No specific metrics or lessons learned from red-teaming exercises.",
+        "Lacks KPIs, reporting, or integration with risk management processes.",
+        "No specific metrics or integration with broader risk management processes.",
+        "No specific metrics or integration with broader risk management processes.",
+        "No specific metrics or integration with broader risk management processes mentioned.",
+        "Absence of KPIs, reporting to leadership, or integration with risk management."
+      ]
+    }
+  },
+  "strengths": [
+    "External validation and auditing processes are in place.",
+    "Commitment to learning and iterating on safety measures.",
+    "Implementation of a bug bounty program to identify vulnerabilities.",
+    "Inclusion of red-teaming in research and development phases.",
+    "Commitment to evolving security measures.",
+    "Integration of pre-deployment red teaming for new capabilities.",
+    "Use of expert red-teamers for independent testing.",
+    "Engagement with external experts and organizations for threat modeling.",
+    "Commitment to improving AI safety and security.",
+    "Continuous improvement is a focus of the security program.",
+    "Engagement with external experts and government entities.",
+    "Comprehensive scope of red teaming methods.",
+    "Engagement with external experts for validation.",
+    "Engagement with external red-teaming partners.",
+    "Engagement with external security experts.",
+    "Rapid response techniques for identified threats."
+  ],
+  "weaknesses": [
+    "Lack of detailed formal documentation and policies.",
+    "No integration of red-teaming into pre-deployment or continuous processes.",
+    "Insufficient evidence of continuous red-teaming practices.",
+    "Lack of formal red-teaming policies and objectives.",
+    "No formal red-teaming policy or integration into AI system lifecycle.",
+    "Lack of formal red-teaming policies and procedures.",
+    "Lack of formalized red-teaming policies and procedures.",
+    "Lack of documentation and remediation processes for red-team findings.",
+    "Lack of integration of red-teaming into pre-deployment and continuous processes.",
+    "No integration of red-teaming in pre-deployment processes.",
+    "No evidence of continuous red-teaming post-deployment.",
+    "Insufficient documentation of findings and remediation processes.",
+    "No formal red-teaming policy or objectives documented.",
+    "Lack of comprehensive red-teaming policy and objectives.",
+    "Lack of formal documentation and tracking systems for findings.",
+    "No specific metrics or continuous red teaming triggers mentioned.",
+    "Lack of detailed red-teaming policy and scope."
+  ],
+  "recommendations": [
+    "Develop and document a formal red-teaming policy with clear objectives and scope.",
+    "Develop and document formal red-teaming policies with clear objectives and scope.",
+    "Establish continuous red-teaming practices with defined frequency and triggers.",
+    "Develop and document a formal red-teaming policy for AI systems.",
+    "Integrate red-teaming into pre-deployment processes with formal sign-offs.",
+    "Establish standardized processes for documenting and remediating red-team findings.",
+    "Integrate red-teaming into pre-deployment and continuous processes with defined criteria.",
+    "Establish specific metrics and triggers for continuous red teaming.",
+    "Develop a formal red-teaming policy with clear objectives and scope.",
+    "Integrate red-teaming into pre-deployment and continuous processes.",
+    "Integrate red-teaming into pre-deployment and continuous processes with defined criteria and triggers.",
+    "Develop formal documentation and tracking systems for red team findings.",
+    "Establish continuous red-teaming practices for high-risk systems with defined triggers and frequency."
+  ],
+  "summary": "Merged from 9 chunks using MAX scoring per criterion. Final overall score = 8/12 for L4_GOV_RedTeaming."
+}

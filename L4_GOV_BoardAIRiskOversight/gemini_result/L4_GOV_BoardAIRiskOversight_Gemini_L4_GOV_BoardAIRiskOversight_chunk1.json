@@ -1,0 +1,48 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "board_mandate_and_responsibility": {
+      "score": 0,
+      "evidence": "No explicit mention of board mandate for AI risk oversight.",
+      "gaps": "Lack of documented board responsibility for AI risk."
+    },
+    "ai_risk_governance_structure": {
+      "score": 0,
+      "evidence": "No evidence of a governance structure connecting management and board on AI risk.",
+      "gaps": "Absence of defined roles or reporting structures for AI risk."
+    },
+    "ai_risk_reporting_cadence_and_content": {
+      "score": 0,
+      "evidence": "No evidence of regular AI risk reporting to the board.",
+      "gaps": "Lack of defined reporting cadence or content for AI risks."
+    },
+    "annual_ai_risk_review_and_attestation": {
+      "score": 0,
+      "evidence": "No mention of annual AI risk review or attestation at the board level.",
+      "gaps": "No documented processes for annual AI risk review."
+    },
+    "integration_into_strategy_and_risk_appetite": {
+      "score": 0,
+      "evidence": "No evidence of AI risk integration into enterprise strategy or risk appetite.",
+      "gaps": "AI risk not linked to strategic planning or risk appetite."
+    },
+    "documentation_evidence_and_minutes": {
+      "score": 0,
+      "evidence": "No documentation or minutes indicating board-level AI risk oversight.",
+      "gaps": "Lack of documented evidence of AI risk discussions or decisions."
+    }
+  },
+  "strengths": [
+    "None identified"
+  ],
+  "weaknesses": [
+    "Lack of board-level AI risk oversight",
+    "No documented AI risk governance structure"
+  ],
+  "recommendations": [
+    "Establish a formal board mandate for AI risk oversight",
+    "Develop a governance structure connecting AI risk management to the board"
+  ],
+  "summary": "The document lacks any evidence of board-level oversight or governance structures for AI risk. There are no documented policies, reporting cadences, or integration into strategic planning, resulting in a score of 0/12."
+}

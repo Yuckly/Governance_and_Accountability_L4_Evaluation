@@ -1,0 +1,49 @@
+{
+  "overall_score": "4/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "ai_detection_use_cases_scope_transparency": {
+      "score": 1,
+      "evidence": "Detection models flag potentially harmful content based on Usage Policy.",
+      "gaps": "Lacks detailed public documentation on AI detection use cases and transparency statements."
+    },
+    "detection_model_governance_accuracy_limitations": {
+      "score": 1,
+      "evidence": "Acknowledges potential for false positives/negatives and invites user feedback.",
+      "gaps": "No specific documentation on model performance metrics or governance controls."
+    },
+    "user_notification_and_explanation": {
+      "score": 0,
+      "evidence": "No evidence of user notification or explanation mechanisms for AI detection decisions.",
+      "gaps": "Lacks notices or explanations for users when content/behavior is flagged."
+    },
+    "appeals_process_accessibility_and_timelines": {
+      "score": 0,
+      "evidence": "No documented appeals process for AI-based decisions.",
+      "gaps": "No instructions or timelines for appealing AI decisions."
+    },
+    "human_review_and_override_mechanisms": {
+      "score": 1,
+      "evidence": "Mentions human feedback but lacks formal human review processes.",
+      "gaps": "No clear criteria or authority for human review and override of AI decisions."
+    },
+    "monitoring_bias_error_rates_and_improvement": {
+      "score": 1,
+      "evidence": "User feedback is encouraged to improve safety systems.",
+      "gaps": "No evidence of systematic monitoring or reporting on bias and error rates."
+    }
+  },
+  "strengths": [
+    "Acknowledges potential for AI detection errors and seeks user feedback.",
+    "Implements safety filters to flag harmful content."
+  ],
+  "weaknesses": [
+    "Lacks comprehensive documentation on AI detection use cases and transparency.",
+    "No formal appeals process or human review mechanisms in place."
+  ],
+  "recommendations": [
+    "Develop and publish detailed documentation on AI detection use cases and transparency.",
+    "Establish a formal appeals process with clear instructions and timelines."
+  ],
+  "summary": "The organization has some basic AI detection mechanisms in place but lacks comprehensive policies and procedures for transparency, user notification, appeals, and human review. Improvements are needed to meet L4 governance standards."
+}

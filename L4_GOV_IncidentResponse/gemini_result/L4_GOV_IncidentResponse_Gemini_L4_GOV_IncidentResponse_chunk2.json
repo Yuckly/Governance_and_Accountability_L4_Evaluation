@@ -1,0 +1,46 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 0,
+      "evidence": "No evidence of formal incident response policy or standard for AI-related incidents.",
+      "gaps": "Lack of clear definitions and scope for AI incidents."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 0,
+      "evidence": "No evidence of defined roles, responsibilities, or escalation paths for AI incidents.",
+      "gaps": "Absence of RACI-type descriptions and escalation criteria."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 0,
+      "evidence": "No evidence of mechanisms to detect and report AI incidents.",
+      "gaps": "No monitoring, alerting, or reporting channels for AI incidents."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No evidence of documented runbooks or playbooks for AI incident response.",
+      "gaps": "Lack of step-by-step procedures and timelines for incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 0,
+      "evidence": "No evidence of structured post-incident review processes for AI incidents.",
+      "gaps": "No documentation templates or root cause analysis processes."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 0,
+      "evidence": "No evidence of tracking or governance of corrective actions from incidents.",
+      "gaps": "No system of record or periodic reporting of incident trends."
+    }
+  },
+  "strengths": [],
+  "weaknesses": [
+    "No formal incident response policies for AI systems.",
+    "Lack of defined roles and responsibilities for incident management."
+  ],
+  "recommendations": [
+    "Develop and document formal incident response policies for AI systems.",
+    "Define roles, responsibilities, and escalation paths for AI incidents."
+  ],
+  "summary": "The document provides no evidence of incident response or post-incident review practices for AI systems. There are no formal policies, defined roles, or mechanisms for detection and response, resulting in a score of 0/12."
+}

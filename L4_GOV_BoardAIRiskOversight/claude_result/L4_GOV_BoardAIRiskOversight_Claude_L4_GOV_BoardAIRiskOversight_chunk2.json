@@ -1,0 +1,46 @@
+{
+  "overall_score": "0/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "board_mandate_and_responsibility": {
+      "score": 0,
+      "evidence": "No explicit assignment of responsibility for AI risk oversight in board charters or policies.",
+      "gaps": "Lack of documented board mandate for AI risk oversight."
+    },
+    "ai_risk_governance_structure": {
+      "score": 0,
+      "evidence": "No defined roles or governance structure connecting management and board on AI risk.",
+      "gaps": "Absence of clear governance structure for AI risk reporting to the board."
+    },
+    "ai_risk_reporting_cadence_and_content": {
+      "score": 0,
+      "evidence": "No evidence of regular AI risk reporting cadence or content to the board.",
+      "gaps": "No defined reporting cadence or content for AI risk topics."
+    },
+    "annual_ai_risk_review_and_attestation": {
+      "score": 0,
+      "evidence": "No evidence of annual AI risk review or attestation at the board level.",
+      "gaps": "Lack of documented annual AI risk review processes or attestations."
+    },
+    "integration_into_strategy_and_risk_appetite": {
+      "score": 0,
+      "evidence": "No evidence of AI risk oversight integration into enterprise strategy or risk appetite.",
+      "gaps": "AI risk considerations not linked to strategic planning or risk appetite."
+    },
+    "documentation_evidence_and_minutes": {
+      "score": 0,
+      "evidence": "No documentation or minutes evidencing board-level AI risk oversight.",
+      "gaps": "Absence of documented evidence of AI risk discussions or decisions."
+    }
+  },
+  "strengths": [],
+  "weaknesses": [
+    "No formal AI risk oversight policies or procedures at the board level.",
+    "Lack of documented governance structure for AI risk management."
+  ],
+  "recommendations": [
+    "Develop and document formal board-level AI risk oversight policies.",
+    "Establish a clear governance structure for AI risk reporting and management."
+  ],
+  "summary": "The document lacks any evidence of board-level AI risk oversight, governance structures, or documented processes. There is no indication of integration of AI risk into the organization's strategy or risk appetite."
+}

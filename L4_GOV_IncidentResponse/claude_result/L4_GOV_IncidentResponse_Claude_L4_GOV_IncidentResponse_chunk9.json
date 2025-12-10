@@ -1,0 +1,49 @@
+{
+  "overall_score": "3/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "incident_policy_scope_definitions": {
+      "score": 0,
+      "evidence": "No specific mention of AI-related incident response policy or scope definitions.",
+      "gaps": "Lack of formal incident response policy for AI incidents."
+    },
+    "incident_roles_responsibilities_escalation": {
+      "score": 1,
+      "evidence": "Roles like RSO, President, and Navex Case Manager are mentioned for handling reports.",
+      "gaps": "No clear escalation paths or specific roles for AI incidents."
+    },
+    "incident_detection_reporting_channels": {
+      "score": 1,
+      "evidence": "Multiple reporting channels are available for noncompliance issues.",
+      "gaps": "No specific mechanisms for detecting or reporting AI incidents."
+    },
+    "incident_response_runbooks_timeline": {
+      "score": 0,
+      "evidence": "No evidence of runbooks or timelines for AI incident response.",
+      "gaps": "Absence of documented procedures for AI incident response."
+    },
+    "post_incident_review_root_cause": {
+      "score": 0,
+      "evidence": "No mention of post-incident review processes for AI incidents.",
+      "gaps": "Lack of structured PIR or root cause analysis for AI incidents."
+    },
+    "corrective_actions_tracking_and_governance": {
+      "score": 1,
+      "evidence": "Periodic updates to the board and case management are mentioned.",
+      "gaps": "No specific tracking or governance for corrective actions from AI incidents."
+    }
+  },
+  "strengths": [
+    "Multiple reporting channels for noncompliance issues.",
+    "Periodic updates to the board regarding noncompliance cases."
+  ],
+  "weaknesses": [
+    "No specific AI incident response policy or procedures.",
+    "Lack of structured post-incident review processes for AI incidents."
+  ],
+  "recommendations": [
+    "Develop and implement a formal AI incident response policy.",
+    "Establish structured post-incident review processes for AI incidents."
+  ],
+  "summary": "The document lacks specific policies and procedures for AI incident response and post-incident reviews. While there are general reporting channels and roles for noncompliance issues, they do not specifically address AI-related incidents."
+}
